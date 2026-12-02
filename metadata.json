@@ -1,0 +1,6 @@
+{
+  "name": "Circuit Breaker",
+  "description": "Auto-Fuel gas continuity and cross-chain emergency circuit breaker control plane for Reactive Omni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
